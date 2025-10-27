@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            padding: 0;
+            background-color: #000;
+            color: white;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+        }
+        h2 > span {
+            position: relative;
+            display: inline-block;
+            color: red;
+            vertical-align: bottom;
+            overflow: hidden;
+            height: 1.25em;
+        }
+        h2 > span > span {
+            display: block;
+            animation: anim 5s infinite ease;
+
+        }
+        @keyframes anim {
+            0% {
+                transform: translate(0%);
+            }
+            25% {
+                transform: translate(-100%);
+            }
+            50% {
+                transform: translate(-200%);
+
+            }
+            75% {
+                transform: translate(-400%);
+            }
+        }
+    </style>
+</head>
+<body>
+    <h2>
+        Baki Duniya ros ja naii
+        <span>
+            <span>Sada</span>
+            <span>Rab </span>
+            <span>Razi</span>
+            <span>Ra</span>
+        </span>
+    </h2>
+    
+</body>
+</html>
